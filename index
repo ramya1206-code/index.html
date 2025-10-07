@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    color: #333;
+  }
+  header {
+    background-color: #1a61c5;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
+  main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: rgb(230, 141, 141);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  section {
+    margin-bottom: 30px;
+  }
+  h2 {
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    padding: 5px 0;
+  }
+  footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <main>
+    <section id="bio">
+      <h2>Bio</h2>
+      <p>Hello! I'm Ramya, a passionate web developer with a focus on front-end design and responsive layouts. I enjoy creating user-friendly and visually appealing websites.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>React.js</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <p><strong>Web Developer Intern</strong> at HEX Solutions (2023)</p>
+      <p>Worked on developing and maintaining web pages, improving UI/UX, and optimizing site performance.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: ramya@example.com</p>
+      <p>Phone: +91 98765 43210</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
